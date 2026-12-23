@@ -1,0 +1,290 @@
+* {
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.main {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.one {
+    background-color: rgb(8, 8, 92);
+    color: white;
+    height: 80px;
+    padding: 16px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav {
+    list-style: none;
+}
+
+.two {
+    display: flex;
+    gap: 30px;
+    color: white;
+    align-items: center;
+}
+
+/* active status Css */
+.two a {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding-bottom: 6px;
+}
+
+/* Active (Home) or  yellow Hover */
+.two a.active,
+.two a:hover {
+    color: #f4c430;
+}
+
+.two a.active::after,
+.two a:hover::after {
+    content: "";
+    position: absolute;
+    left: -6px;
+    right: -6px;
+    bottom: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #f4c430 25%, #f4c430 75%, transparent);
+}
+
+/* active status css end */
+
+.three {
+    height: 300px;
+    padding: 20px 4%;
+    background-color: rgb(217, 234, 243);
+}
+
+.three h2 {
+    font-size: 26px;
+    margin-bottom: 22px;
+}
+
+.two a {
+    color: white;
+    text-decoration: none;
+}
+
+.two a:hover {
+    color: #f1c643;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+
+
+}
+
+.profile-img {
+    height: 190px;
+    width: 190px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.intro {
+    font-size: 28px;
+    margin-bottom: 14px;
+}
+
+.sub-intro {
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: rgb(8, 49, 90);
+    color: white;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* About Section */
+
+.four {
+    margin: 10px auto;
+    padding: 24px 28px;
+    border-radius: 8px;
+    height: 150px;
+    width: 1220px;
+    background-color: rgb(233, 243, 226);
+
+}
+
+.about-content {
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    font-size: 24px;
+    margin-bottom: 14px;
+    color: rgb(6, 128, 55);
+}
+
+.about-text {
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* Skills Section */
+
+.five {
+    margin: 0px 3%;
+    padding: 20px 20px;
+}
+
+.skill-title {
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: rgb(16, 16, 87);
+}
+
+.skill-list {
+    margin-left: 22px;
+    line-height: 1.7;
+    font-size: 18px;
+    /* gap: 10px; */
+    padding-left: 10px;
+}
+
+/* Education Section */
+
+
+.edu-title {
+    display: flex;
+    text-align: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-size: 24px;
+    color: rgb(72, 13, 128);
+    margin-left: 22px;
+
+    padding-left: 40px;
+}
+
+.edu-table {
+
+    width: 90%;
+    border-collapse: collapse;
+    font-size: 18px;
+    margin-left: 60px;
+}
+
+.edu-table th,
+.edu-table td {
+    border: 1px solid rgb(233, 220, 245);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.edu-table th {
+    background-color: rgb(233, 220, 245);
+}
+
+/* Contact Me */
+
+.seven {
+
+    height: 370px;
+    background-color: rgb(247, 236, 226);
+    width: 1320px;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+.con-title {
+    display: flex;
+    text-align: center;
+    /* gap: 10px; */
+    margin-bottom: 0;
+    font-size: 24px;
+    color: #d97706;
+    margin-left: 20px;
+    margin-top: 30px;
+    padding-left: 30px;
+    padding-top: 24px;
+
+}
+
+.contact-form {
+    padding-left: 85px;
+    padding-top: 15px;
+}
+
+.form-row {
+    line-height: 2.2;
+}
+
+.form-row textarea {
+    vertical-align: top;
+
+}
+
+#name,
+#email {
+    height: 25px;
+    width: 350px;
+}
+
+#message {
+    height: 100px;
+    width: 333px;
+
+
+}
+
+.options {
+    display: flex;
+    gap: 10px;
+}
+
+.form-row-one {
+    padding-top: 5px;
+    display: flex;
+    gap: 10px;
+    padding-left: 6px;
+    padding-bottom: 10px;
+}
+
+
+.submit-btn {
+    margin-left: 12px;
+    margin-top: 8px;
+    background-color: #1d57b8;
+    color: white;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 3px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.submit-btn:hover {
+    background-color: #164491;
+}
+
+.footer {
+    background-color: #163056;
+    color: white;
+    text-align: center;
+    padding: 18px 10px;
+    font-size: 16px;
+
+}

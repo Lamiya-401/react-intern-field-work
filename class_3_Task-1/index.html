@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="one">
+            <h1>John Smith <br>
+                <p style="font-size:20px; font-weight: 500; margin:2px;">Web Developer</p>
+            </h1>
+            <ul class="nav">
+    <div class="two">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </div>
+</ul>
+        </div>
+
+        <div class="three" >
+            <h2>Home</h2>
+            <div class="home-content">
+                <img src="photo/pic-1.jpg" alt="John Smith" class="profile-img">
+                <div class="home-text">
+                    <p class="intro">Hello, I am <strong>John Smith</strong>.</p>
+                    <p class="sub-intro">I am a Web Developer.</p>
+                    <a href="#contact" class="btn">Contact Me</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+
+<div class="four">
+<h1 class="about-content"><i class="fa-solid fa-circle-user"></i>About Me</h1>
+<p class="about-text">I love to create simple and useful websites. I am learning <br>HTML and CSS.
+                My goal is to become a professional <br> Web Developer.</p>
+</div>
+
+<div class="five">
+    <h1 class="skill-title"><i class="fa-solid fa-star"></i></i>Skills</h1>
+    <ul class="skill-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git & Github</li>
+    </ul>
+</div>
+
+<!-- Education Section -->
+
+<div class="six">
+    <h1 class="edu-title"><i class="fa-solid fa-graduation-cap"></i>Education</h1>
+    <table class="edu-table">
+        <thead>
+            <tr>
+                <th>Degree</th>
+                <th>Instituation</th>
+                <th>Year</th>
+                <th>Result</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HSC</td>
+                <td>ABC College</td>
+                <td>2022</td>
+                <td>4.50</td>
+            </tr>
+            <tr>
+                <td>BSc in CSE</td>
+                <td>XYZ University</td>
+                <td>2026</td>
+                <td>3.75</td>
+            </tr>
+            <tr>
+                <td>SSC</td>
+                <td>DEF School</td>
+                <td>2020</td>
+                <td>4.70</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Contact Section -->
+
+<div class="seven">
+    <h1 class="con-title"><i class="fa-solid fa-circle-user"></i>Contact Me</h1>
+    <form class="contact-form">
+        <div class="form-row">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your Email">
+                </div>
+                <div class="form-row">
+                    <label for="message">Message:</label>
+                    <textarea id="message" rows="6" placeholder="Write your message...."></textarea>
+                </div>
+
+<div class="form-row-one inline-row">
+    <label>Gender:</label>
+    <div class="options">
+        <label><input type="radio" name="gender" value="male" checked>Male</label>
+         <label><input type="radio" name="gender" value="female">Female</label>
+          <label><input type="radio" name="gender" value="other">Other</label>
+    </div>
+</div>
+
+<div class="form-row-one inline-row">
+    <label>Skills : </label>
+    <div class="options">
+        <label><input type="checkbox" name="skills" value="html" checked>HTML</label>
+         <label ><input type="checkbox" name="skills" value="css" checked>CSS</label>
+          <label><input type="checkbox" name="skills" value="javascript">JavaScript</label>
+           <label><input type="checkbox" name="skills" value="react">React</label>
+    </div>
+</div>
+
+<button type="submit" class="submit-btn">Submit</button>
+
+
+</div>
+
+</form>
+
+<!-- Footer Section -->
+
+<footer class="footer">
+            <p>@2024 John Smith. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
