@@ -1,0 +1,8 @@
+# React Intern Field Work
+
+4th-year CSE field work intern track repository containing class practices, tasks, and notes organized by folder.
+
+## Progress
+- `class_1/` — HTML basics and local media practice
+
+> Full folder index and final summary will be updated once the field work track concludes.
