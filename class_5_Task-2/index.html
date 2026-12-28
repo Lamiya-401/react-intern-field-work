@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="bg-white text-gray-900 font-serif">
+
+    <!-- Header & Navbar -->
+    <header class="bg-slate-900 text-white px-6 py-5 flex justify-between items-center">
+        <div>
+            <h1 class="text-3xl font-bold">John Smith</h1>
+            <p class="text-sm text-gray-300">Web Developer</p>
+        </div>
+
+        <nav class="flex gap-6">
+            <a href="#home" class="text-amber-400 border-b-2 border-amber-400 pb-1">Home</a>
+            <a href="#about" class="hover:text-amber-400 pb-1">About</a>
+            <a href="#skills" class="hover:text-amber-400 pb-1">Skills</a>
+            <a href="#education" class="hover:text-amber-400 pb-1">Education</a>
+            <a href="#contact" class="hover:text-amber-400 pb-1">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="bg-blue-50 px-6 py-10">
+        <h2 class="text-2xl font-bold text-slate-900 mb-6">Home</h2>
+
+        <div class="flex items-center gap-8">
+            <img src="photo/pic-1.jpg" alt="John Smith" class="w-48 h-52 object-cover rounded">
+
+            <div class="space-y-3">
+                <p class="text-2xl">Hello, I am <span class="font-bold text-blue-900">John Smith</span>.</p>
+                <p class="text-lg text-gray-700">I am a Web Developer.</p>
+                <a href="#contact" class="inline-block bg-blue-800 text-white px-5 py-2 rounded hover:bg-blue-900">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Sections -->
+    <main class="p-6">
+
+        <!-- About Me -->
+        <section id="about" class="bg-green-50 p-6 rounded">
+            <h2 class="text-2xl font-bold text-green-800 mb-3">
+                <i class="fa-solid fa-circle-user mr-2"></i>About Me
+            </h2>
+            <p class="text-gray-700">
+                I love to create simple and useful websites. I am learning <br>HTML and CSS. My goal is to become a
+                professional <br> Web Developer.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="p-6">
+            <h2 class="text-2xl font-bold text-blue-900 mb-3">
+                <i class="fa-solid fa-star mr-2"></i>Skills
+            </h2>
+            <ul class="list-disc pl-6 text-gray-800">
+                <li class="pb-1">HTML</li>
+                <li class="pb-1">CSS</li>
+                <li class="pb-1">JavaScript</li>
+                <li class="pb-1">Git & GitHub</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="p-6">
+            <h2 class="text-2xl font-bold text-purple-900 mb-4">
+                <i class="fa-solid fa-graduation-cap mr-2"></i>Education
+            </h2>
+
+            <table class="w-full border border-gray-300 text-left">
+                <thead class="bg-purple-100">
+                    <tr>
+                        <th class="border border-gray-300 p-3">Degree</th>
+                        <th class="border border-gray-300 p-3">Institution</th>
+                        <th class="border border-gray-300 p-3">Year</th>
+                        <th class="border border-gray-300 p-3">Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="border border-gray-300 p-3">HSC</td>
+                        <td class="border border-gray-300 p-3">ABC College</td>
+                        <td class="border border-gray-300 p-3">2022</td>
+                        <td class="border border-gray-300 p-3">4.50</td>
+                    </tr>
+                    <tr>
+                        <td class="border border-gray-300 p-3">BSc in CSE</td>
+                        <td class="border border-gray-300 p-3">XYZ University</td>
+                        <td class="border border-gray-300 p-3">2026</td>
+                        <td class="border border-gray-300 p-3">3.75</td>
+                    </tr>
+                    <tr>
+                        <td class="border border-gray-300 p-3">SSC</td>
+                        <td class="border border-gray-300 p-3">DEF School</td>
+                        <td class="border border-gray-300 p-3">2020</td>
+                        <td class="border border-gray-300 p-3">4.70</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Me -->
+        <section id="contact" class="bg-amber-50 p-6 rounded">
+            <h2 class="text-2xl font-bold text-orange-700 mb-5">
+                <i class="fa-solid fa-circle-user mr-2"></i>Contact Me
+            </h2>
+
+            <form>
+                <div class="flex items-center gap-4 pb-3">
+                    <label for="name" class="w-24 font-medium">Name:</label>
+                    <input type="text" id="name" placeholder="Enter your name"
+                        class="w-80 bg-white border border-gray-300 p-2 rounded">
+                </div>
+
+                <div class="flex items-center gap-4 pb-3">
+                    <label for="email" class="w-24 font-medium">Email:</label>
+                    <input type="email" id="email" placeholder="Enter your email"
+                        class="w-80 bg-white border border-gray-300 p-2 rounded">
+                </div>
+
+                <div class="flex items-start gap-4 pb-3">
+                    <label for="message" class="w-24 font-medium">Message:</label>
+                    <textarea id="message" rows="4" placeholder="Write your message..."
+                        class="w-80 bg-white border border-gray-300 p-2 rounded"></textarea>
+                </div>
+
+                <div class="flex items-center gap-4 pb-3">
+                    <span class="w-24 font-medium">Gender:</span>
+                    <div class="flex gap-4">
+                        <label><input type="radio" name="gender" value="male" checked> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                        <label><input type="radio" name="gender" value="other"> Other</label>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4 pb-3">
+                    <span class="w-24 font-medium">Skills:</span>
+                    <div class="flex gap-4">
+                        <label><input type="checkbox" name="skills" value="html" checked> HTML</label>
+                        <label><input type="checkbox" name="skills" value="css" checked> CSS</label>
+                        <label><input type="checkbox" name="skills" value="js"> JavaScript</label>
+                        <label><input type="checkbox" name="skills" value="react"> React</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="bg-blue-800 text-white px-6 py-2 rounded hover:bg-blue-900">
+                    Submit
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white text-center py-6">
+        @ 2024 John Smith. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
